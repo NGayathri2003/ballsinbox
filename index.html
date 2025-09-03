@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ball Box Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Ball Box Game 🎯</h1>
+        
+        <div class="control-panel">
+            <div class="input-section">
+                <label for="initialValue">Set Initial Value:</label>
+                <input type="number" id="initialValue" placeholder="Enter initial value" min="1">
+                <button onclick="initializeBoxes()">Initialize Boxes</button>
+            </div>
+            
+            <div class="choice-section">
+                <h3>Game Choices:</h3>
+                <button class="choice-btn" onclick="executeChoice(1)">
+                    Choice 1: Double All Balls
+                </button>
+                <button class="choice-btn" onclick="executeChoice(2)">
+                    Choice 2: Move Consecutive to Last
+                </button>
+                <button class="choice-btn" onclick="executeChoice(3)">
+                    Choice 3: Odd to Even Boxes
+                </button>
+                <button class="reset-btn" onclick="resetGame()">Reset Game</button>
+            </div>
+        </div>
+
+        <div class="boxes-container" id="boxesContainer">
+            <div class="box violet-box" data-box="A">
+                <div class="box-header">
+                    <h3>Box A</h3>
+                    <span class="color-label">Violet</span>
+                </div>
+                <div class="ball-count" id="countA">0</div>
+                <div class="balls-display" id="ballsA"></div>
+            </div>
+            
+            <div class="box orange-box" data-box="B">
+                <div class="box-header">
+                    <h3>Box B</h3>
+                    <span class="color-label">Orange</span>
+                </div>
+                <div class="ball-count" id="countB">0</div>
+                <div class="balls-display" id="ballsB"></div>
+            </div>
+            
+            <div class="box green-box" data-box="C">
+                <div class="box-header">
+                    <h3>Box C</h3>
+                    <span class="color-label">Green</span>
+                </div>
+                <div class="ball-count" id="countC">0</div>
+                <div class="balls-display" id="ballsC"></div>
+            </div>
+            
+            <div class="box white-box" data-box="D">
+                <div class="box-header">
+                    <h3>Box D</h3>
+                    <span class="color-label">White</span>
+                </div>
+                <div class="ball-count" id="countD">0</div>
+                <div class="balls-display" id="ballsD"></div>
+            </div>
+        </div>
+
+        <div class="game-log" id="gameLog">
+            <h3>Game Log:</h3>
+            <div class="log-content" id="logContent">
+                Welcome! Set an initial value and initialize the boxes to start playing.
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
